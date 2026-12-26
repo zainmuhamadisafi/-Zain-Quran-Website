@@ -1,0 +1,6 @@
+{
+  "name": "Zain's Salah & Quran",
+  "description": "Bringing Hearts Closer to the Quran — Listen to beautiful Quran recitations, soulful Azan, and Islamic reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
